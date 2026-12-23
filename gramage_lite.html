@@ -477,7 +477,7 @@ window.openPanel = function(kind){ if (kind==='upg' && !panel.classList.contains
       '<p style="font-size:12px;opacity:.7">Focus: +600 крита (30с) · Might: +17% атаки (30с) · Block: −25% урона (30с) · Ult Defense: +40% защиты, −150 скорости (30с)</p>' +
       '<div id="enhList"></div>' + '<button class="btn close" onclick="closePanel()">Закрыть</button>';
     panel.classList.add('open');
-    // список точильного
+    // список точильногyо
     let list = '';
     for (const id in WEAPONS){ const w = WEAPONS[id]; const en = (P.weapon && P.weapon.id===id) ? P.weapon.enh : null;
       if (en === null) continue;
